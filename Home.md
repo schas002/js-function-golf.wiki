@@ -1,1 +1,1 @@
-[Main Page](Main_Page)
+[Main Page](Main-Page)
