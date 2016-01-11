@@ -1,1 +1,1 @@
-Welcome to the js-function-golf wiki!
+[Main Page](Main_Page)
